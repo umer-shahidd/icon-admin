@@ -187,20 +187,15 @@ export function PlatformSettings() {
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <CreditCard className="h-5 w-5" />
-                  Stripe Configuration
+                 
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div>
-                  <Label>Stripe Publishable Key</Label>
-                  <Input 
-                    type="password" 
-                    defaultValue="pk_test_xxxxxxxxxxxxxxxxxxxxxxxx"
-                    placeholder="pk_live_..."
-                  />
+                 
                 </div>
                 <div>
-                  <Label>Stripe Secret Key</Label>
+                  <Label>REMOVED</Label>
                   <Input 
                     type="password" 
                     defaultValue="sk_test_xxxxxxxxxxxxxxxxxxxxxxxx"
